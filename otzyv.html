@@ -3,10 +3,10 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="robots" content="noindex">
+<meta name="robots" content="noindex, nofollow">
 <title>Оставить отзыв — NEORIX</title>
-<link rel="icon" href="favicon-32.png?v=2" sizes="32x32" type="image/png">
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="icon" href="/favicon-32.png?v=2" sizes="32x32" type="image/png">
+<link rel="stylesheet" href="/fonts/fonts.css">
 <style>
 *{margin:0;padding:0;box-sizing:border-box}
 body{font-family:'Inter',-apple-system,sans-serif;background:#0a0a0a;color:#e5e5e5;line-height:1.6;font-weight:300;min-height:100vh}
@@ -41,6 +41,7 @@ textarea{min-height:140px;resize:vertical}
 .thanks p{color:#999}
 .thanks a{display:inline-block;margin-top:28px;font-size:12px;letter-spacing:2px;text-transform:uppercase;color:#10b981}
 footer{text-align:center;color:#555;font-size:12px;margin-top:48px}
+.tg-note{margin-top:24px;padding:18px;border:1px solid #222;background:#0d0d0d;text-align:center}.tg-note p{color:#999;font-size:14px;margin-bottom:12px}.tg-note a.tg-btn{display:inline-block;margin-top:0;padding:12px 24px;border:1px solid #10b981;color:#10b981;font-size:12px;letter-spacing:2px;text-transform:uppercase;text-decoration:none}.tg-note a.tg-btn:hover{background:#10b981;color:#0a0a0a}
 @media(max-width:480px){.wrap{padding:28px 18px 56px}.logo{margin-bottom:36px}.box{padding:24px 18px}.lead{margin-bottom:32px}.form-group input,.form-group textarea{font-size:16px}.btn{min-height:48px}.stars label{font-size:40px}}
 </style>
 </head>
@@ -69,12 +70,14 @@ footer{text-align:center;color:#555;font-size:12px;margin-top:48px}
       <div class="form-group"><label for="f-text">Отзыв</label><textarea id="f-text" name="text" required></textarea></div>
       <div class="form-consent"><label><input type="checkbox" name="consent" value="да" required> <span>Соглашаюсь на обработку персональных данных и публикацию отзыва на сайте в соответствии с <a href="privacy.html" target="_blank">политикой</a></span></label></div>
       <button type="submit" class="btn">Отправить отзыв</button>
+      <div class="tg-note"><p>Хотите добавить фото объекта? Пришлите его в Telegram</p><a class="tg-btn" href="https://t.me/neorix_su" target="_blank" rel="noopener">Отправить фото в Telegram →</a></div>
       <p class="err" id="err">Не удалось отправить. Позвоните нам: +7 999 900-44-65</p>
     </form>
     <div class="thanks" id="thanks">
       <div class="check">✓</div>
       <h2>Спасибо!</h2>
       <p>Ваш отзыв отправлен. Он появится на сайте после проверки.</p>
+      <div class="tg-note"><p>Хотите добавить фото объекта? Пришлите его в Telegram</p><a class="tg-btn" href="https://t.me/neorix_su" target="_blank" rel="noopener">Отправить фото в Telegram →</a></div>
       <a href="/">На главную →</a>
     </div>
   </div>
